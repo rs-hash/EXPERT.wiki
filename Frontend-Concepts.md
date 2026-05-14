@@ -77,6 +77,9 @@
 > 1. Container vs presentational
 > 1. compound components
 > 1. controlled vs uncontrolled
+
+***
+
 # 4. UI Architecture
 1. ## component design
 > 1. Reusability
@@ -88,6 +91,9 @@
 > 1. Feature based structure
 > 1. Micro frontend
 > 1. API layer separation
+
+***
+
 # 5. Data Transformation
 1. ## Operations
 > 1. map/filter/reduce
@@ -97,6 +103,9 @@
 1. ## Complex
 > 1. normalize API responses
 > 1. tree -> flat date
+
+***
+
 # 6. Performance Engineering
 ## 1. React optimization
 > 1. Memoization
@@ -106,8 +115,61 @@
 > 1. code splitting
 > 1. virtualization
 > 1. Debounce / throttle
+
+***
+
 # 7. UI Component system
+1. ## Core UI
+> 1. Modal
+> 1. Dropdown
+> 1. Tabs
+> 1. Accordion
+1. ## Advanced UI
+> 1. Autocomplete
+> 1. Multi select
+> 1. Date  picker
+> 1. Tree view
+1. ## Complex systems
+> 1. Infinite scroll
+> 1. Virtualized list
+> 1. Kanban board
+> 1. Chat UI
+> 1. Dashboard
+
+***
+
 # 8. System design
+1. ## Application design
+> 1. Netflix
+> 1. Chat system
+> 1. Data Dashboard
+> 1. Large tables
+1. ## Core concepts
+> 1. caching strategy
+> 1. pagination vs infinite scroll
+> 1. optimistic UI
+> 1. request deduplication
+> 1. error handling
+
+***
+
 # 9. Testing
+## 1. Unit testing
+## 1. Integration testing
+## 1. Mocking APIS
+## 1. Edge cases
+
+***
+
 # 10. Accessibility
+## 1. Aria roles
+## 1. keyboard navigation
+## 1. semantic HTML
+
+***
+
 # 11. Security
+1. ## XSS
+1. ## CSRF
+1. ## Input sanitization
+1. ## secure storage
