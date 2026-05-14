@@ -38,6 +38,21 @@
 ***
 
 # 2. Browser & DOM
+1. ## DOM Fundamentals
+> 1. DOM tree
+> 1. Manipulation
+1. ## Rendering pipeline
+> 1. Layout (reflow)
+> 1. paint / composite
+1. ## Events sytem
+> 1. Capturing/ Bubbling
+> 1. Event delegation
+1. ## Browser API's
+> 1. IntersectionObserver
+> 1. ResizeObserver
+> 1. MutationObserver
+> 1. LocalStorage/ session storage
+> 1. websockets
 # 3. React
 # 4. UI Architecture
 # 5. Data Transformation
