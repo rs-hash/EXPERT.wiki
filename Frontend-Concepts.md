@@ -53,10 +53,59 @@
 > 1. MutationObserver
 > 1. LocalStorage/ session storage
 > 1. websockets
+
+***
+
 # 3. React
+## 1. Core
+> 1. Functional components
+> 1. Hooks ( usestate, useEffect, useRef )
+## 1. Advanced hooks
+> 1. useMemo / useCallback
+> 1. useReducer
+> 1. custom hooks
+> 1. others
+## 1. Internals
+> 1. Reconcilation
+> 1. Fiber
+> 1. Rendering lifecycle
+## 1. State Management
+> 1. Context API
+> 1. Redux / Zustand
+> 1. Server state ( React Query )
+## 1. Patterns
+> 1. Container vs presentational
+> 1. compound components
+> 1. controlled vs uncontrolled
 # 4. UI Architecture
+1. ## component design
+> 1. Reusability
+> 1. seperation of concerns
+1. ## Design system
+> 1. Atomic design
+> 1. Theming
+1. ## App Architecture
+> 1. Feature based structure
+> 1. Micro frontend
+> 1. API layer separation
 # 5. Data Transformation
+1. ## Operations
+> 1. map/filter/reduce
+> 1. groupBy
+> 1. flatten
+> 1. deduplication
+1. ## Complex
+> 1. normalize API responses
+> 1. tree -> flat date
 # 6. Performance Engineering
+## 1. React optimization
+> 1. Memoization
+> 1. Avoid rerenders
+## 1. Frontend optimization
+> 1. Lazy loading
+> 1. code splitting
+> 1. virtualization
+> 1. Debounce / throttle
 # 7. UI Component system
 # 8. System design
 # 9. Testing
