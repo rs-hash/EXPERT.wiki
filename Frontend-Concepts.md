@@ -78,237 +78,237 @@
 
 # 3. React
 
-Core
+1. Core
 
-Functional Components
-Hooks: useState, useEffect, useRef
+> 1. Functional Components
+> 1. Hooks: useState, useEffect, useRef
 
-Advanced Hooks
+1. Advanced Hooks
 
-useMemo, useCallback, useReducer, custom hooks
+> 1. useMemo, useCallback, useReducer, custom hooks
 
-Internals
+1. Internals
 
-Reconciliation
-Fiber
-Rendering lifecycle
+> 1. Reconciliation
+> 1. Fiber
+> 1. Rendering lifecycle
 
-State Management
+1. State Management
 
-Context API
-Redux / Zustand
-React Query / Server state
+> 1. Context API
+> 1. Redux / Zustand
+> 1. React Query / Server state
 
-Patterns
+1. Patterns
 
-Container vs Presentational
-Compound Components
-Controlled vs Uncontrolled
+> 1. Container vs Presentational
+> 1. Compound Components
+> 1. Controlled vs Uncontrolled
 
-Advanced React Topics
+1. Advanced React Topics
 
-Concurrent React / Suspense / Lazy hydration
-Server Components (RSC)
-Error Boundaries & Advanced Error Handling
-Profiler API
-React Portals
-StrictMode advanced usage
-SSR hydration issues & pitfalls
-Memoization pitfalls (stale closures, reference equality)
+> 1. Concurrent React / Suspense / Lazy hydration
+> 1. Server Components (RSC)
+> 1. Error Boundaries & Advanced Error Handling
+> 1. Profiler API
+> 1. React Portals
+> 1. StrictMode advanced usage
+> 1. SSR hydration issues & pitfalls
+> 1. Memoization pitfalls (stale closures, reference equality)
 
 ***
 
 # 4. UI Architecture
-Component design, Reusability, Separation of Concerns
-Design System
-Atomic Design
-Theming
-App Architecture
-Feature-based structure
-Microfrontend
-API Layer Separation
-Advanced Topics
-Microfrontend communication patterns (iframe, module federation, events)
-State co-location vs lifting
-Responsive & adaptive design strategies
-CSS-in-JS patterns (Emotion, Styled-components)
-UI composition patterns beyond atomic
-Design tokens & scaling
+1. Component design, Reusability, Separation of Concerns
+1. Design System
+1. Atomic Design
+1. Theming
+1. App Architecture
+1. Feature-based structure
+1. Microfrontend
+1. API Layer Separation
+1. Advanced Topics
+1. Microfrontend communication patterns (iframe, module federation, events)
+1. State co-location vs lifting
+1. Responsive & adaptive design strategies
+1. CSS-in-JS patterns (Emotion, Styled-components)
+1. UI composition patterns beyond atomic
+1. Design tokens & scaling
 
 ***
 
 # 5. Data Transformation
-Basic: map / filter / reduce, groupBy, flatten, deduplication
-Complex: Normalize API responses, Tree → Flat data
-Advanced: Immutable.js / Immer patterns, Streaming / incremental transformations, Observables / RxJS, Complex tree diffing algorithms
+1. Basic: map / filter / reduce, groupBy, flatten, deduplication
+1. Complex: Normalize API responses, Tree → Flat data
+1. Advanced: Immutable.js / Immer patterns, Streaming / incremental transformations, Observables / RxJS, Complex tree diffing algorithms
 
 
 ***
 
 # 6. Performance Engineering
 
-React Optimization
+1. React Optimization
 
-Memoization
-Avoid unnecessary re-renders
+> 1. Memoization
+> 1. Avoid unnecessary re-renders
 
-Frontend Optimization
+1. Frontend Optimization
 
-Lazy Loading
-Code Splitting
-Virtualization
-Debounce / Throttle
+> 1. Lazy Loading
+> 1. Code Splitting
+> 1. Virtualization
+> 1. Debounce / Throttle
 
-Advanced Topics
+1. Advanced Topics
 
-Chrome DevTools / Lighthouse profiling
-Virtual DOM diff optimization
-Idle callbacks / requestIdleCallback
-Web Vitals monitoring (LCP, FID, CLS)
-Critical CSS extraction / Tree shaking / Bundle analysis
-Resource prioritization (fonts, images, scripts)
-Intersection-based lazy loading
+> 1. Chrome DevTools / Lighthouse profiling
+> 1. Virtual DOM diff optimization
+> 1. Idle callbacks / requestIdleCallback
+> 1. Web Vitals monitoring (LCP, FID, CLS)
+> 1. Critical CSS extraction / Tree shaking / Bundle analysis
+> 1. Resource prioritization (fonts, images, scripts)
+> 1. Intersection-based lazy loading
 
 ***
 
 # 7. UI Component System
 
-Core UI
+1. Core UI
 
-Modal, Dropdown, Tabs, Accordion
+> 1. Modal, Dropdown, Tabs, Accordion
 
-Advanced UI
+1. Advanced UI
 
-Autocomplete, Multi-select, Date Picker, Tree View
+> 1. Autocomplete, Multi-select, Date Picker, Tree View
 
-Complex Systems
+1. Complex Systems
 
-Infinite scroll, Virtualized list, Kanban board, Chat UI, Dashboard
+> 1. Infinite scroll, Virtualized list, Kanban board, Chat UI, Dashboard
 
-Advanced Component Topics
+1. Advanced Component Topics
 
-Drag-and-drop implementations
-Context-aware components
-Multi-level nested menus
-Accessibility for complex components
+> 1. Drag-and-drop implementations
+> 1. Context-aware components
+> 1. Multi-level nested menus
+> 1. Accessibility for complex components
 
 ***
 
 # 8. System Design
 
-Applications
+1. Applications
 
-Netflix, Chat system, Data Dashboard, Large tables
+> 1. Netflix, Chat system, Data Dashboard, Large tables
 
-Core Concepts
+1. Core Concepts
 
-Caching strategy
-Pagination vs infinite scroll
-Optimistic UI
-Request deduplication
-Error handling
+> 1. Caching strategy
+> 1. Pagination vs infinite scroll
+> 1. Optimistic UI
+> 1. Request deduplication
+> 1. Error handling
 
-Advanced System Design
+1. Advanced System Design
 
-Offline-first architecture / IndexedDB caching
-Event sourcing patterns
-WebSockets / SSE scaling considerations
-Rate limiting & backoff strategies
-GraphQL / gRPC client considerations
-CDN & cache invalidation strategies
-Observability & logging in frontend
-Distributed frontend architecture / Microfrontends at scale
-Frontend-side state event replay & time travel debugging
+> 1. Offline-first architecture / IndexedDB caching
+> 1. Event sourcing patterns
+> 1. WebSockets / SSE scaling considerations
+> 1. Rate limiting & backoff strategies
+> 1. GraphQL / gRPC client considerations
+> 1. CDN & cache invalidation strategies
+> 1. Observability & logging in frontend
+> 1. Distributed frontend architecture / Microfrontends at scale
+> 1. Frontend-side state event replay & time travel debugging
 
 ***
 
 # 9. Testing
-Unit Testing
-Integration Testing
-Mocking APIs
-Edge Cases
+1. Unit Testing
+1. Integration Testing
+1. Mocking APIs
+1. Edge Cases
 
-Advanced Testing
+1. Advanced Testing
 
-E2E (Cypress / Playwright)
-Visual Regression (Percy, Chromatic)
-Performance Testing (Lighthouse CI)
-Accessibility Testing (axe-core, pa11y)
-Mutation Testing & Test Coverage Analysis
+> 1. E2E (Cypress / Playwright)
+> 1. Visual Regression (Percy, Chromatic)
+> 1. Performance Testing (Lighthouse CI)
+> 1. Accessibility Testing (axe-core, pa11y)
+> 1. Mutation Testing & Test Coverage Analysis
 
 ***
 
 # 10. Accessibility
-ARIA Roles
-Keyboard Navigation
-Semantic HTML
+1. ARIA Roles
+1. Keyboard Navigation
+1. Semantic HTML
 
-Advanced Accessibility
+1. Advanced Accessibility
 
-Focus management in SPAs
-Screen reader testing & advanced ARIA patterns
-Dynamic content updates & live regions
-High contrast / dark mode support
+> 1. Focus management in SPAs
+> 1. Screen reader testing & advanced ARIA patterns
+> 1. Dynamic content updates & live regions
+> 1. High contrast / dark mode support
 
 
 ***
 
 # 11. Security
-XSS, CSRF, Input Sanitization, Secure storage
+1. XSS, CSRF, Input Sanitization, Secure storage
 
-Advanced Security
+1. Advanced Security
 
-Content Security Policy (CSP)
-Subresource Integrity (SRI)
-OAuth / JWT handling
-Secure cookies & SameSite attributes
-Clickjacking prevention
-Secure headers (Referrer-Policy, Feature-Policy)
-Advanced token refresh strategies
-Frontend-side encryption & secrets handling
+> 1. Content Security Policy (CSP)
+> 1. Subresource Integrity (SRI)
+> 1. OAuth / JWT handling
+> 1. Secure cookies & SameSite attributes
+> 1. Clickjacking prevention
+> 1. Secure headers (Referrer-Policy, Feature-Policy)
+> 1. Advanced token refresh strategies
+> 1. Frontend-side encryption & secrets handling
 
 ***
 
 # 12. Networking
-HTTP / HTTPS basics, REST APIs, Fetch / XMLHttpRequest, AbortController
-CORS & preflight requests
-WebSockets / SSE basics
-Polling vs streaming
+1. HTTP / HTTPS basics, REST APIs, Fetch / XMLHttpRequest, AbortController
+1. CORS & preflight requests
+1. WebSockets / SSE basics
+1. Polling vs streaming
 
-Advanced Networking
+1. Advanced Networking
 
-Rate limiting & throttling
-Retry / backoff strategies
-CDN & edge caching considerations
-GraphQL / Apollo / Relay
-Offline & slow network handling
-HTTP/2 & HTTP/3 features
-Prefetch / preload / server push
+> 1. Rate limiting & throttling
+> 1. Retry / backoff strategies
+> 1. CDN & edge caching considerations
+> 1. GraphQL / Apollo / Relay
+> 1. Offline & slow network handling
+> 1. HTTP/2 & HTTP/3 features
+> 1. Prefetch / preload / server push
 
 ***
 
 # 13. Tooling & DevOps
-NPM / Yarn, Module resolution, Tree shaking
-Webpack / Vite / Rollup basics
-ESLint / Prettier / Code formatting
-Git workflows (branching, PRs, merging)
+1. NPM / Yarn, Module resolution, Tree shaking
+1. Webpack / Vite / Rollup basics
+1. ESLint / Prettier / Code formatting
+1. Git workflows (branching, PRs, merging)
 
-Advanced Tooling
+1. Advanced Tooling
 
-CI/CD pipelines for frontend
-Automated deployment & build optimizations
-Feature flags / environment config management
-Source maps & error reporting (Sentry, LogRocket)
-Monorepo tooling (Nx, Turborepo, Lerna)
-Advanced bundling & caching strategies
-Frontend observability & analytics
+> 1. CI/CD pipelines for frontend
+> 1. Automated deployment & build optimizations
+> 1. Feature flags / environment config management
+> 1. Source maps & error reporting (Sentry, LogRocket)
+> 1. Monorepo tooling (Nx, Turborepo, Lerna)
+> 1. Advanced bundling & caching strategies
+> 1. Frontend observability & analytics
 
 
 ***
 
 # 14. Monitoring & Observability
-Frontend Monitoring Tools: Sentry, LogRocket, Raygun, Rollbar, Bugsnag
-Metrics & Dashboards: Grafana, Kibana, Datadog, Prometheus, New Relic
-Real-time Logging & Tracing: Console + remote logging, network tracing, user session replay, performance metrics (FPS, LCP, FID, CLS)
-Error Handling & Alerts: Aggregation, automated alerts via Slack/Email/Teams
-Advanced Observability Patterns: Correlating frontend & backend traces, Real-user monitoring (RUM), Synthetic monitoring, Anomaly detection & proactive performance tuning
+1. Frontend Monitoring Tools: Sentry, LogRocket, Raygun, Rollbar, Bugsnag
+1. Metrics & Dashboards: Grafana, Kibana, Datadog, Prometheus, New Relic
+1. Real-time Logging & Tracing: Console + remote logging, network tracing, user session replay, performance metrics (FPS, LCP, FID, CLS)
+1. Error Handling & Alerts: Aggregation, automated alerts via Slack/Email/Teams
+1. Advanced Observability Patterns: Correlating frontend & backend traces, Real-user monitoring (RUM), Synthetic monitoring, Anomaly detection & proactive performance tuning
