@@ -1,4 +1,4 @@
-# PART 3 — FULL 35-DAY MASTER PLAN (Starting May 16, 2026)
+#  FULL 35-DAY MASTER PLAN (Starting May 16, 2026)
 
 # WEEK 1 — JavaScript Foundations + Core DSA
 
