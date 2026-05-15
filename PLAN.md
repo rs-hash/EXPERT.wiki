@@ -128,3 +128,37 @@ Do NOT move to next day until you can:
 - code core implementation without notes
 - solve at least one problem independently
 - discuss tradeoffs and edge cases
+
+# BEST WAY TO REMEMBER EVERYTHING
+## 1. Build > Watch
+
+* Watching tutorials creates false confidence.
+
+* Building creates memory.
+
+## 2. Struggle Is GOOD
+
+* If you struggle 2 hours on debounce:
+* good.
+
+* That’s how deep learning forms.
+
+## 3. Explain Out Loud Daily
+
+Pretend teaching junior engineers.
+
+This rapidly improves:
+
+* retention
+* interview speaking
+* clarity
+## 4. Keep a “Mistakes Document”
+
+Track:
+
+* bugs
+* edge cases
+* forgotten concepts
+* failed interviews
+
+This becomes gold later.
