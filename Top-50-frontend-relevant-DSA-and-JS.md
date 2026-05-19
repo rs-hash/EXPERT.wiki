@@ -2,7 +2,7 @@
 
 (Asked in almost every FE coding round)
 
-# 1.[HashMap / Frequency / String Logic](https://github.com/rs-hash/EXPERT/wiki/Top%E2%80%9050%E2%80%90frontend%E2%80%90relevant%E2%80%90DSA%E2%80%90and%E2%80%90JS-%E2%80%90-Answers)
+# 1.[HashMap / Frequency / String Logic](https://github.com/rs-hash/EXPERT/wiki/1.-HashMap---Frequency---String-Logic-Answers)
 1. Two Sum — https://leetcode.com/problems/two-sum/
 1. Valid Anagram — https://leetcode.com/problems/valid-anagram/
 1. Group Anagrams — https://leetcode.com/problems/group-anagrams/
