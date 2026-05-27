@@ -1,5 +1,5 @@
 # Ultimate Lead/Expert Frontend Checklist
-# 1. Javascript Engine
+# 1. [Javascript concepts](https://github.com/rs-hash/EXPERT/wiki/JS-CONCEPTS-ANSWERS)
 1. Execution Model
 1. Execution Context
 1. Call Stack
