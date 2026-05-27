@@ -1,4 +1,4 @@
-# 1. Execution Model
+# 1. [ Execution Model](https://github.com/rs-hash/EXPERT/wiki/Execution-Model)
 
 > JavaScript executes synchronously on a single call stack. Concurrency is achieved by delegating long-running operations to the host environment, such as browser Web APIs or Node.js native APIs. Once those operations complete, their callbacks are queued. The event loop coordinates execution by moving queued tasks onto the call stack only when the stack is empty. Microtasks, primarily Promise continuations, are prioritized and drained before macrotasks, which has important implications for execution ordering, rendering, and performance.
 > The JavaScript execution model is the foundational architecture dictating how code is evaluated and executed. 
