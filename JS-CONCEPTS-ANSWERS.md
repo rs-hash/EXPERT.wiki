@@ -6,7 +6,7 @@ Here is your **complete, clean, wiki-ready numbered roadmap (ALL topics + links 
 
 ---
 
-## 🔹 Core Runtime Model
+## 🔹 [Core-Runtime-Model](https://github.com/rs-hash/EXPERT/wiki/Core-Runtime-Model)
 
 1. Execution Model — [https://javascript.info/first-steps](https://javascript.info/first-steps)
 2. Execution Context — [https://javascript.info/closure](https://javascript.info/closure)
