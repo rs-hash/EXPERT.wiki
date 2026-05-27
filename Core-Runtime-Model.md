@@ -1,6 +1,7 @@
 # 1. Execution Model
 
-The JavaScript execution model is the foundational architecture dictating how code is evaluated and executed. 
+> JavaScript executes synchronously on a single call stack. Concurrency is achieved by delegating long-running operations to the host environment, such as browser Web APIs or Node.js native APIs. Once those operations complete, their callbacks are queued. The event loop coordinates execution by moving queued tasks onto the call stack only when the stack is empty. Microtasks, primarily Promise continuations, are prioritized and drained before macrotasks, which has important implications for execution ordering, rendering, and performance.
+> The JavaScript execution model is the foundational architecture dictating how code is evaluated and executed. 
 
 * **Single-Threaded:** JavaScript runs on a single main thread, meaning it can execute only one command at a time. It possesses a single Call Stack.
 * **Event Loop & Concurrency:** To prevent blocking the main thread during time-consuming operations (like network requests or timers), JavaScript utilizes an asynchronous execution model. This is managed via the **Event Loop**, **Task Queue (Macrotasks)**, and **Microtask Queue** (e.g., Promises).
