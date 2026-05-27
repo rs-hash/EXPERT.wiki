@@ -1,6 +1,3 @@
-Execution Model
-
----
 
 ## The Strategic TL;DR
 
@@ -189,5 +186,47 @@ As a Lead Engineer, this execution model dictates how I approach front-end perfo
 * **Long Tasks:** If a task takes longer than 50ms, it is classified as a Long Task. I break it up using chunking strategies like `requestIdleCallback` or scheduling chunks via `setTimeout(..., 0)` to yield the main thread back to the browser for interactions.
 * **State Management Batching:** Modern frameworks (like React's concurrent rendering architecture) leverage the Microtask queue to batch state updates together, ensuring the UI re-renders only once per synchronized state modification phase rather than flailing layout calculations on every single assignment.
 
+# Interview Questions
+
+## 1. Thread Scheduling & Concurrency Architecture
+
+*   **Thread Virtualization vs. Native Threads:** JavaScript is single-threaded, but browsers and Node.js run on multi-threaded architectures. Detail the boundary line between the single-threaded V8 runtime and the multi-threaded host OS container. How do they communicate without causing data race conditions?
+*   **The 50ms "Long Task" Threshold:** How do you define a "Long Task" in modern web performance metrics? Explain the architectural impact of a long task on the browser’s main thread, specifically addressing Total Blocking Time (TBT) and Interaction to Next Paint (INP).
+*   **Main-Thread Maintained Chunking:** If you have an array processing operation containing 500,000 data nodes that must run on the client, what specific scheduling strategies (e.g., `requestIdleCallback`, `MessageChannel`, `setTimeout` yielding) would you use to chunk the computation to maintain a fluid 60fps or 120fps UI?
+*   **Web Workers & SharedArrayBuffer Architecture:** How do Web Workers isolate execution models? Explain how data is passed between threads via structured cloning versus Transferable Objects. What architectural risks (e.g., deadlocks, race conditions) are introduced if you implement multi-threading via `SharedArrayBuffer` and `Atomics`?
+
+---
+
+## 2. Event Loop Mechanics & Queue Deep-Dives
+
+*   **Microtask Starvation Loop:** Write a conceptual code snippet using `queueMicrotask` or recursive `Promise` chains that intentionally starves the Macrotask queue. What happens to the browser UI, user input events, and background timers under this condition?
+*   **MessageChannel vs. setTimeout(fn, 0):** Why do modern framework frameworks (such as React's Scheduler package) prefer utilizing a `MessageChannel` macro-task over a `setTimeout(fn, 0)` macro-task for scheduling deferred operations? Address the physical 4ms clamping penalty enforced by browsers on nested timers.
+*   **Unhandled Promise Rejections Execution Flow:** When an asynchronous promise rejects and there is no `.catch()` block attached, at what stage of the execution model cycle does the `unhandledrejection` event fire? How does the engine keep track of these unresolved microtask failures?
+*   **Queue Prioritization Across Browsers:** Given that the HTML spec outlines the event loop processing model, how do different browser engines (V8/Blink vs. JavaScriptCore/WebKit vs. SpiderMonkey/Gecko) structurally manage task queues? Do multiple macrotask queues exist for different types of operations (e.g., mouse interactions vs. network tasks)?
+
+---
+
+## 3. Rendering Pipeline & Layout Lifecycle Integration
+
+*   **The Compositor Thread vs. Main Thread Boundary:** Explain why CSS transforms or animations can sometimes run butter-smooth even when the main JavaScript execution stack is completely locked by an infinite synchronous loop.
+*   **requestAnimationFrame (rAF) Scheduling Position:** Where exactly does `requestAnimationFrame` execute relative to the Microtask queue, the Macrotask queue, and the actual pixel paint operation? Trace its exact sequence inside a single frame cycle.
+*   **Microtask Execution Mid-Event:** If a user clicks a button, and the synchronous click handler queues three distinct microtasks and one macrotask, explain the interleaving of execution code before the browser executes a dynamic layout/style recalculation (Recalculate Style -> Layout -> Paint).
+*   **rAIC (requestIdleCallback) Scheduling Mechanics:** Explain how the browser calculates the `deadline.timeRemaining()` value inside a `requestIdleCallback`. What happens to an idle callback if the user suddenly generates high-priority UI interactions?
+
+---
+
+## 4. Advanced Node.js Execution Model Variances
+
+*   **Event Loop Phased Architecture:** Contrast the browser event loop with the Node.js `libuv` multi-phase loop. Diagram the execution sequence across the 6 specific phases: **Timers**, **Pending Callbacks**, **Idle/Prepare**, **Poll**, **Check (`setImmediate`)**, and **Close Callbacks**.
+*   **process.nextTick() vs. queueMicrotask():** What is the historical and technical architectural difference between Node’s `process.nextTick()` queue and the standard V8 Microtask queue? Which queue fires first when synchronous execution yields?
+*   **Thread Pool (`UV_THREADPOOL_SIZE`) Exhaustion:** Node.js delegates filesystem operations, cryptographic calls, and zlib processing to a fixed-size internal C++ thread pool. How do you diagnose and tune thread pool exhaustion if your Node api server starts dropping network connections or blocking requests under massive cryptographic workloads?
+
+---
+
+## 5. Modern Language Structures & Compilation Models
+
+*   **Async/Await Underlying Transpilation:** Before native engine support, how did Babel compile `async/await` down into ES5 syntax using Generators and State Machine abstractions? Explain how the runtime controls yielding and re-entering the execution context stack upon Promise resolutions.
+*   **Top-Level Await Impact on Module Loading:** How does an ES Module utilizing a top-level `await` statement at its root scope modify the execution and instantiation model of a dependency graph? Does it block the initialization of sibling imports?
+*   **JIT (Just-In-Time) Compilation Interaction:** How does the V8 engine’s compilation pipeline (Ignition interpreter -> Sparkplug baseline compiler -> Maglev/TurboFan optimizing compilers) interact with runtime code execution patterns? What are "deoptimizations" (Deopts) in the execution model, and how does unpredictable polymorphic code cause the engine to throw away compiled machine code?
 
 
