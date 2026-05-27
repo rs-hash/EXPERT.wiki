@@ -10,6 +10,14 @@
 ---
 
 # 2. Execution Context
+> ## Executive Summary: Execution Context At-A-Glance
+> * **What It Is:** The physical memory container and wrapper environment created by the engine to compile, scope, and run a block of code.
+> * **The Three Types:** Global Context (one per script), Functional Context (one created dynamically per function invocation), and Eval Context.
+> * **Internal Anatomy:** Contains a **Lexical Environment** (key-value storage ledger for variables/functions plus a link to the parent scope chain) and a **Dynamic `this` Binding** property evaluated at call-time.
+> * **The Two Phases:** 1. *Creation Phase:* Pre-parses code, registers functions, hoists `var` as `undefined`, and enforces the Temporal Dead Zone (TDZ) for `let`/`const`.
+>     2. *Execution Phase:* Runs the compiled bytecode line-by-line and assigns actual values.
+> * **Real-World Application:** Misunderstanding how lexical execution contexts freeze references inside variables leads directly to **Stale Closures** in asynchronous code and React hooks (e.g., `useEffect`), which can be remediated using functional state update architecture.
+
 
 An Execution Context is an abstract environment created by the JS engine to evaluate and execute code. Think of it as the "scope wrap" of currently executing code.
 
