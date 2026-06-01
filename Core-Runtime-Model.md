@@ -417,6 +417,20 @@ Here is how I structure my thoughts out loud during an architectural interview:
 
 # 5. Garbage Collection (GC)
 
+* "Garbage Collection in JavaScript is an automatic memory management system where the engine frees Heap memory that is no longer reachable from active references.
+
+* Modern engines like V8 primarily use a Mark-and-Sweep algorithm. The GC starts from root references—like the global scope, active stack frames, and closures—and marks everything that is still reachable. Anything not reachable from those roots is considered garbage and gets cleaned up during the sweep phase.
+
+* To optimize performance, V8 uses a generational model. New objects are allocated in the Young Generation, which is collected frequently using a fast scavenger process, while long-lived objects get promoted to the Old Generation, which is cleaned less often but with more expensive full GC cycles.
+
+* A key thing to understand is that full garbage collection is a Stop-the-World operation, meaning JavaScript execution is paused while memory is being scanned. If an application creates too many short-lived objects, it can trigger frequent GC cycles, which leads to UI jank or frame drops in the browser.
+
+* From a practical frontend perspective, most memory issues come from objects that are still reachable when they shouldn’t be—commonly due to closures, event listeners, timers, or global references. That’s what causes memory leaks, not the absence of manual free calls like in lower-level languages.
+
+* To handle this in real applications, I focus on reducing unnecessary allocations in hot paths, cleaning up event listeners properly, and sometimes using patterns like object reuse or WeakMap-based caching so that the garbage collector can reclaim memory naturally without being blocked by lingering references.
+
+* So overall, I treat GC not as a background detail, but as part of the performance budget—because excessive allocation and poor reference management directly translate into runtime pauses and degraded user experience."
+
 ## Understanding Garbage Collection (GC) in JavaScript
 
 In JavaScript, memory management is automated—the engine allocates memory when objects are created and frees it when they are no longer needed. This automatic reclamation process is managed by the **Garbage Collector (GC)**. 
@@ -552,7 +566,6 @@ Here is how I present my depth of knowledge on Garbage Collection to an intervie
 * **Explain Leveraging Advanced Structures for GC Cleanliness:** "To write highly performant, leak-proof web applications, I leverage JavaScript’s native memory management primitives like `WeakMap` and `WeakSet`. When managing metadata caches or associating state with a DOM node, using a traditional `Map` keeps a strong reference to that node, blocking GC even if the node is removed from the tree. By utilizing a `WeakMap`, the key reference is held 'weakly'—meaning if the DOM node is removed, the engine will automatically sweep both the key and value from the Heap without manual intervention."
 * **Connect Allocation Discipline to Scale Architecture:** "Ultimately, writing senior-level code means thinking about allocation discipline. When working with data streams, micro-frontend states, or heavy processing pipelines, I design my systems to reuse object paths and arrays. Minimizing allocation velocity ensures the application state remains securely inside V8's fast New Space, vastly reducing the necessity of long-running, blocking Old Space GC routines."
 
-```
 
 ---
 
