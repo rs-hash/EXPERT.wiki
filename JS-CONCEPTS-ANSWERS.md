@@ -8,15 +8,15 @@ Here is your **complete, clean, wiki-ready numbered roadmap (ALL topics + links 
 
 ## 🔹 [Core-Runtime-Model](https://github.com/rs-hash/EXPERT/wiki/Core-Runtime-Model)
 
-1. Execution Model — [https://javascript.info/first-steps](https://javascript.info/first-steps)
-2. Execution Context — [https://javascript.info/closure](https://javascript.info/closure)
-3. Call Stack — [https://javascript.info/recursion](https://javascript.info/recursion)
-4. Memory (Stack vs Heap) — [https://javascript.info/garbage-collection](https://javascript.info/garbage-collection)
-5. Garbage Collection — [https://javascript.info/garbage-collection](https://javascript.info/garbage-collection)
+1. Execution Model 
+2. Execution Context 
+3. Call Stack
+4. Memory (Stack vs Heap)
+5. Garbage Collection
 
 ---
 
-## 🔹 Scope, Closures & Environment
+## 🔹  [Scope, Closures & Environment](https://github.com/rs-hash/EXPERT/wiki/Scope,-Closures-&-Environment)
 
 6. Scope and Closures — [https://javascript.info/closure](https://javascript.info/closure)
 7. Block / Function Scope — [https://javascript.info/var](https://javascript.info/var)
