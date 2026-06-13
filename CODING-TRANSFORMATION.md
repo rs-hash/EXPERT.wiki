@@ -54,6 +54,14 @@ const grouped = users.reduce((acc, item) => {
   acc[item.department].push(item);
   return acc;
 }, {});
+
+OR
+
+const grouped = users.reduce((acc, item) => {
+  (acc[item.department] ??= []).push(item);
+  return acc;
+}, {});
+
 ```
 
 ```js
