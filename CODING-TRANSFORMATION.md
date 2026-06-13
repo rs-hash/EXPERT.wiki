@@ -143,6 +143,7 @@ OUTPUT
 
 # 2. FLATTEN
 
+## 1. Example 1
 ```js
 INPUT
 const arr = [
@@ -167,4 +168,41 @@ const result = arr.reduce((acc, item) => {
 ```js
 OUTPUT
 [1, 2, 3, 4, 5]
+```
+
+## 2. Example 2
+```js
+const categories = [
+  {
+    name: "Electronics",
+    products: ["Phone", "Laptop"]
+  },
+  {
+    name: "Books",
+    products: ["JS", "React"]
+  },
+  {
+    name: "Clothes",
+    products: ["Shirt"]
+  }
+];
+```
+
+```js
+const result = categories.reduce((acc, item) => {
+    if (Array.isArray(item.products)) {
+        acc.push(...item.products);
+    }
+    return acc;
+}, []);
+```
+
+```js
+[
+  "Phone",
+  "Laptop",
+  "JS",
+  "React",
+  "Shirt"
+]
 ```
