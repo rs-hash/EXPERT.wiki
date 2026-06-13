@@ -28,4 +28,32 @@ const result = fruits.reduce((acc, item) => {
 }, {});
 
 ```
+> OUTPUT
+> {
+>   apple: 3,
+>   banana: 2,
+>   orange: 1
+> }
+## 2. GROUP BY
 
+> INPUT
+```js
+const users = [
+  { id: 1, name: "Alice", department: "Engineering" },
+  { id: 2, name: "Bob", department: "Sales" },
+  { id: 3, name: "Charlie", department: "Engineering" },
+  { id: 4, name: "David", department: "HR" }
+];
+
+
+```
+
+```js
+SOLUTION
+
+```
+
+```js
+OUTPUT
+
+```
