@@ -1,4 +1,4 @@
-# REDUCE
+# 1. REDUCE
 
 ## 1. FREQUENCY COUNT
 
@@ -139,4 +139,32 @@ OUTPUT
   Charlie: 200
 }
 
+```
+
+# 2. FLATTEN
+
+```js
+INPUT
+const arr = [
+  [1, 2],
+  [3],
+  [4, 5]
+];
+```
+
+```js
+SOLUTION
+
+const result = arr.reduce((acc, item) => {
+    if (Array.isArray(item)) {
+        acc.push(...item);
+    }
+    return acc;
+}, []);
+
+```
+
+```js
+OUTPUT
+[1, 2, 3, 4, 5]
 ```
