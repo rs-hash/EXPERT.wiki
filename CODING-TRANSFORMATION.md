@@ -3,23 +3,18 @@
 ## 1. FREQUENCY COUNT
 
 
-
+```js
 Input
 
-> const fruits = [
->   "apple",
->   "banana",
->   "apple",
->   "orange",
->   "banana",
->   "apple"
-> ];
-
-> {
->   apple: 3,
->   banana: 2,
->   orange: 1
-> }
+ const fruits = [
+   "apple",
+   "banana",
+   "apple",
+   "orange",
+   "banana",
+   "apple"
+ ];
+```
 
 ```js
 const result = fruits.reduce((acc, item) => {
@@ -28,16 +23,19 @@ const result = fruits.reduce((acc, item) => {
 }, {});
 
 ```
-> OUTPUT
-> {
->   apple: 3,
->   banana: 2,
->   orange: 1
-> }
+```js
+ OUTPUT
+ {
+   apple: 3,
+   banana: 2,
+   orange: 1
+ }
+```
 ## 2. GROUP BY
 
-> INPUT
+>
 ```js
+INPUT
 const users = [
   { id: 1, name: "Alice", department: "Engineering" },
   { id: 2, name: "Bob", department: "Sales" },
@@ -51,6 +49,11 @@ const users = [
 ```js
 SOLUTION
 
+const grouped = users.reduce((acc, item) => {
+  acc[item.department] = acc[item.department] || [];
+  acc[item.department].push(item);
+  return acc;
+}, {});
 ```
 
 ```js
