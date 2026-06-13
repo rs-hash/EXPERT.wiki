@@ -81,3 +81,62 @@ OUTPUT
 }
 
 ```
+
+## 3. INDEX BY
+```js
+INPUT
+
+const users = [
+  { id: 101, name: "Alice" },
+  { id: 205, name: "Bob" },
+  { id: 309, name: "Charlie" }
+];
+```
+
+```js
+SOLUTION
+const indexedUsers = users.reduce((acc, item) => {
+  acc[item.id] = item;
+  return acc;
+}, {});
+```
+
+```js
+OUTPUT
+{
+  101: { id: 101, name: "Alice" },
+  205: { id: 205, name: "Bob" },
+  309: { id: 309, name: "Charlie" }
+}
+```
+
+## 4. AGGREGATE
+```js
+INPUT
+const orders = [
+  { customer: "Alice", amount: 100 },
+  { customer: "Bob", amount: 50 },
+  { customer: "Alice", amount: 75 },
+  { customer: "Bob", amount: 25 },
+  { customer: "Charlie", amount: 200 }
+];
+```
+
+```js
+SOLUTION
+const result = orders.reduce((acc, item) => {
+    acc[item.customer] = (acc[item.customer] || 0) + item.amount;
+    return acc;
+}, {});
+```
+
+
+```js
+OUTPUT
+{
+  Alice: 175,
+  Bob: 75,
+  Charlie: 200
+}
+
+```
