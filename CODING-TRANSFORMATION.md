@@ -56,4 +56,17 @@ SOLUTION
 ```js
 OUTPUT
 
+{
+  Engineering: [
+    { id: 1, name: "Alice", department: "Engineering" },
+    { id: 3, name: "Charlie", department: "Engineering" }
+  ],
+  Sales: [
+    { id: 2, name: "Bob", department: "Sales" }
+  ],
+  HR: [
+    { id: 4, name: "David", department: "HR" }
+  ]
+}
+
 ```
