@@ -206,3 +206,30 @@ const result = categories.reduce((acc, item) => {
   "Shirt"
 ]
 ```
+## 3. RECURSIVE FLATTENING
+```js
+INPUT
+const tree = {
+  value: 1,
+  children: [
+    { value: 2, children: [] },
+    { value: 3, children: [] }
+  ]
+};
+```
+```js
+SOLUTION
+let flatten = (node) => {
+    let result = [node.value];
+
+    for (const child of node.children) {
+        result.push(...flatten(child));
+    }
+
+    return result;
+};
+```
+```js
+OUTPUT
+[1, 2, 3]
+```
