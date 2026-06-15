@@ -233,3 +233,80 @@ let flatten = (node) => {
 OUTPUT
 [1, 2, 3]
 ```
+## 4. Flatten a Tree Structure into an Array of Full Paths
+
+```js
+INPUT
+const tree = {
+  name: "src",
+  children: [
+    {
+      name: "components",
+      children: [
+        {
+          name: "Button",
+          children: []
+        },
+        {
+          name: "Modal",
+          children: []
+        }
+      ]
+    },
+    {
+      name: "hooks",
+      children: [
+        {
+          name: "useFetch",
+          children: []
+        },
+        {
+          name: "useAuth",
+          children: []
+        }
+      ]
+    },
+    {
+      name: "utils",
+      children: []
+    }
+  ]
+};
+
+```
+
+```js
+SOLUTION
+const buildPath = (node, parentPath = "") => {
+  // Build the current node's full path
+  const currentPath = parentPath
+    ? `${parentPath}/${node.name}`
+    : node.name;
+
+  // Include the current path
+  let result = [currentPath];
+
+  // Recursively process all children
+  for (const child of node.children) {
+    result.push(...buildPath(child, currentPath));
+  }
+
+  return result;
+};
+
+console.log(buildPath(tree));
+```
+
+```js
+OUTPUT
+[
+  "src",
+  "src/components",
+  "src/components/Button",
+  "src/components/Modal",
+  "src/hooks",
+  "src/hooks/useFetch",
+  "src/hooks/useAuth",
+  "src/utils"
+]
+```
