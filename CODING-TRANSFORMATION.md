@@ -310,3 +310,86 @@ OUTPUT
   "src/utils"
 ]
 ```
+
+## Build Tree (Array → Tree)
+```js
+const arr = [
+  { id: 1, name: "CEO", parentId: null },
+  { id: 2, name: "CTO", parentId: 1 },
+  { id: 3, name: "CFO", parentId: 1 },
+  { id: 4, name: "Engineering Manager", parentId: 2 },
+  { id: 5, name: "Developer", parentId: 4 }
+];
+```
+```js
+function buildTree(arr) {
+
+  const nodeMap = arr.reduce((acc, item) => {
+    acc[item.id] = {
+      ...item,
+      children: []
+    };
+
+    return acc;
+  }, {});
+
+  const roots = [];
+
+  for (const item of arr) {
+
+    if (item.parentId === null) {
+      roots.push(nodeMap[item.id]);
+    } else {
+      nodeMap[item.parentId]
+        .children
+        .push(nodeMap[item.id]);
+    }
+
+  }
+
+  return roots;
+}
+```
+```js
+CEO
+├── CTO
+│     └── Engineering Manager
+│              └── Developer
+└── CFO
+
+[
+  {
+    id: 1,
+    name: "CEO",
+    parentId: null,
+    children: [
+      {
+        id: 2,
+        name: "CTO",
+        parentId: 1,
+        children: [
+          {
+            id: 4,
+            name: "Engineering Manager",
+            parentId: 2,
+            children: [
+              {
+                id: 5,
+                name: "Developer",
+                parentId: 4,
+                children: []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        id: 3,
+        name: "CFO",
+        parentId: 1,
+        children: []
+      }
+    ]
+  }
+]
+```
