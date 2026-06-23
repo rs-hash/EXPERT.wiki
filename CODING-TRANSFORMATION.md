@@ -310,8 +310,8 @@ OUTPUT
   "src/utils"
 ]
 ```
-
-## Build Tree (Array → Tree)
+# BUILD 
+## 1. Build Tree (Array → Tree)
 ```js
 const arr = [
   { id: 1, name: "CEO", parentId: null },
